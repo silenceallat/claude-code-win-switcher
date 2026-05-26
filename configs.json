@@ -3,13 +3,23 @@
   "configs": [
     {
       "id": "176e9311",
-      "name": "GLM 示例配置",
+      "name": "智谱 GLM-4.6 示例配置",
       "isDefault": true,
       "ANTHROPIC_AUTH_TOKEN": "your-glm-api-token-here",
       "ANTHROPIC_BASE_URL": "https://open.bigmodel.cn/api/coding/paas/v4/chat/completions",
       "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
       "AI_model": "GLM-4.6",
       "createdAt": "2025-11-09T17:51:06.852614"
+    },
+    {
+      "id": "a2c71e05",
+      "name": "智谱 GLM-5.1 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "your-glm-api-token-here",
+      "ANTHROPIC_BASE_URL": "https://open.bigmodel.cn/api/coding/paas/v4/chat/completions",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "GLM-5.1",
+      "createdAt": "2026-05-26T08:00:00.000000"
     },
     {
       "id": "4f6ca74a",
@@ -42,6 +52,66 @@
       "createdAt": "2025-11-09T17:54:10.102300"
     },
     {
+      "id": "d1a82f01",
+      "name": "OpenAI GPT-4.1 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "sk-your-openai-token-here",
+      "ANTHROPIC_BASE_URL": "https://api.openai.com/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "gpt-4.1",
+      "createdAt": "2026-05-26T08:01:00.000000"
+    },
+    {
+      "id": "d1a82f02",
+      "name": "OpenAI GPT-4.1-mini 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "sk-your-openai-token-here",
+      "ANTHROPIC_BASE_URL": "https://api.openai.com/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "gpt-4.1-mini",
+      "createdAt": "2026-05-26T08:02:00.000000"
+    },
+    {
+      "id": "d1a82f03",
+      "name": "OpenAI GPT-4.1-nano 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "sk-your-openai-token-here",
+      "ANTHROPIC_BASE_URL": "https://api.openai.com/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "gpt-4.1-nano",
+      "createdAt": "2026-05-26T08:03:00.000000"
+    },
+    {
+      "id": "e2b93f04",
+      "name": "OpenAI o3 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "sk-your-openai-token-here",
+      "ANTHROPIC_BASE_URL": "https://api.openai.com/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "o3",
+      "createdAt": "2026-05-26T08:04:00.000000"
+    },
+    {
+      "id": "e2b93f05",
+      "name": "OpenAI o3-mini 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "sk-your-openai-token-here",
+      "ANTHROPIC_BASE_URL": "https://api.openai.com/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "o3-mini",
+      "createdAt": "2026-05-26T08:05:00.000000"
+    },
+    {
+      "id": "e2b93f06",
+      "name": "OpenAI o4-mini 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "sk-your-openai-token-here",
+      "ANTHROPIC_BASE_URL": "https://api.openai.com/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "o4-mini",
+      "createdAt": "2026-05-26T08:06:00.000000"
+    },
+    {
       "id": "b72d91f5",
       "name": "Azure OpenAI 示例配置",
       "isDefault": false,
@@ -53,13 +123,53 @@
     },
     {
       "id": "c3e84bd0",
-      "name": "DeepSeek 示例配置",
+      "name": "DeepSeek Coder 示例配置",
       "isDefault": false,
       "ANTHROPIC_AUTH_TOKEN": "sk-your-deepseek-token-here",
       "ANTHROPIC_BASE_URL": "https://api.deepseek.com/v1/",
       "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
       "AI_model": "deepseek-coder",
       "createdAt": "2025-11-09T17:56:14.812930"
+    },
+    {
+      "id": "c3e84bd1",
+      "name": "DeepSeek V3 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "sk-your-deepseek-token-here",
+      "ANTHROPIC_BASE_URL": "https://api.deepseek.com/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "deepseek-chat",
+      "createdAt": "2026-05-26T08:07:00.000000"
+    },
+    {
+      "id": "c3e84bd2",
+      "name": "DeepSeek V4 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "sk-your-deepseek-token-here",
+      "ANTHROPIC_BASE_URL": "https://api.deepseek.com/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "deepseek-v4",
+      "createdAt": "2026-05-26T08:08:00.000000"
+    },
+    {
+      "id": "c3e84bd3",
+      "name": "DeepSeek V4 Pro 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "sk-your-deepseek-token-here",
+      "ANTHROPIC_BASE_URL": "https://api.deepseek.com/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "deepseek-v4-pro",
+      "createdAt": "2026-05-26T08:09:00.000000"
+    },
+    {
+      "id": "c3e84bd4",
+      "name": "DeepSeek R1 推理模型 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "sk-your-deepseek-token-here",
+      "ANTHROPIC_BASE_URL": "https://api.deepseek.com/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "deepseek-reasoner",
+      "createdAt": "2026-05-26T08:10:00.000000"
     },
     {
       "id": "d94b6efa",
@@ -93,13 +203,33 @@
     },
     {
       "id": "fbe13d8a",
-      "name": "通义千问 DashScope 示例配置",
+      "name": "通义千问 Qwen-Max 示例配置",
       "isDefault": false,
       "ANTHROPIC_AUTH_TOKEN": "sk-your-dashscope-token-here",
-      "ANTHROPIC_BASE_URL": "https://dashscope.aliyuncs.com/api/v1/",
+      "ANTHROPIC_BASE_URL": "https://dashscope.aliyuncs.com/compatible-mode/v1/",
       "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
       "AI_model": "qwen-max",
       "createdAt": "2025-11-09T18:00:22.712554"
+    },
+    {
+      "id": "fbe13d8b",
+      "name": "通义千问 Qwen3-235B 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "sk-your-dashscope-token-here",
+      "ANTHROPIC_BASE_URL": "https://dashscope.aliyuncs.com/compatible-mode/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "qwen3-235b-a22b",
+      "createdAt": "2026-05-26T08:11:00.000000"
+    },
+    {
+      "id": "fbe13d8c",
+      "name": "通义千问 Qwen3-Coder 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "sk-your-dashscope-token-here",
+      "ANTHROPIC_BASE_URL": "https://dashscope.aliyuncs.com/compatible-mode/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "qwen3-coder",
+      "createdAt": "2026-05-26T08:12:00.000000"
     },
     {
       "id": "0c6fe5d1",
@@ -110,6 +240,176 @@
       "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
       "AI_model": "llama-3.1-70b-versatile",
       "createdAt": "2025-11-09T18:01:24.965113"
+    },
+    {
+      "id": "1a2b3c01",
+      "name": "Anthropic Claude 官方示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "sk-ant-your-anthropic-token-here",
+      "ANTHROPIC_BASE_URL": "https://api.anthropic.com/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "claude-sonnet-4-20250514",
+      "createdAt": "2026-05-26T08:13:00.000000"
+    },
+    {
+      "id": "1a2b3c02",
+      "name": "Google Gemini 2.5 Pro 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "your-google-api-key-here",
+      "ANTHROPIC_BASE_URL": "https://generativelanguage.googleapis.com/v1beta/openai/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "gemini-2.5-pro",
+      "createdAt": "2026-05-26T08:14:00.000000"
+    },
+    {
+      "id": "1a2b3c03",
+      "name": "Google Gemini 2.5 Flash 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "your-google-api-key-here",
+      "ANTHROPIC_BASE_URL": "https://generativelanguage.googleapis.com/v1beta/openai/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "gemini-2.5-flash",
+      "createdAt": "2026-05-26T08:15:00.000000"
+    },
+    {
+      "id": "2b3c4d01",
+      "name": "xAI Grok-3 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "xai-your-grok-token-here",
+      "ANTHROPIC_BASE_URL": "https://api.x.ai/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "grok-3",
+      "createdAt": "2026-05-26T08:16:00.000000"
+    },
+    {
+      "id": "2b3c4d02",
+      "name": "xAI Grok-3-mini 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "xai-your-grok-token-here",
+      "ANTHROPIC_BASE_URL": "https://api.x.ai/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "grok-3-mini",
+      "createdAt": "2026-05-26T08:17:00.000000"
+    },
+    {
+      "id": "3c4d5e01",
+      "name": "Mistral Large 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "your-mistral-api-key-here",
+      "ANTHROPIC_BASE_URL": "https://api.mistral.ai/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "mistral-large-latest",
+      "createdAt": "2026-05-26T08:18:00.000000"
+    },
+    {
+      "id": "3c4d5e02",
+      "name": "Mistral Codestral 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "your-mistral-api-key-here",
+      "ANTHROPIC_BASE_URL": "https://api.mistral.ai/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "codestral-latest",
+      "createdAt": "2026-05-26T08:19:00.000000"
+    },
+    {
+      "id": "4d5e6f01",
+      "name": "百度文心 ERNIE 4.5 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "your-baidu-api-key-here",
+      "ANTHROPIC_BASE_URL": "https://qianfan.baidubce.com/v2/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "ernie-4.5-8k-preview",
+      "createdAt": "2026-05-26T08:20:00.000000"
+    },
+    {
+      "id": "5e6f7a01",
+      "name": "讯飞星火 SparkDesk 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "your-spark-api-key-here",
+      "ANTHROPIC_BASE_URL": "https://spark-api-open.xf-yun.com/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "spark-max",
+      "createdAt": "2026-05-26T08:21:00.000000"
+    },
+    {
+      "id": "6f7a8b01",
+      "name": "百川 Baichuan4-Turbo 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "your-baichuan-api-key-here",
+      "ANTHROPIC_BASE_URL": "https://api.baichuan-ai.com/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "Baichuan4-Turbo",
+      "createdAt": "2026-05-26T08:22:00.000000"
+    },
+    {
+      "id": "7a8b9c01",
+      "name": "零一万物 Yi-Large 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "your-yi-api-key-here",
+      "ANTHROPIC_BASE_URL": "https://api.lingyiwanwu.com/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "yi-large",
+      "createdAt": "2026-05-26T08:23:00.000000"
+    },
+    {
+      "id": "8b9c0d01",
+      "name": "阶跃星辰 Step-2 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "your-stepfun-api-key-here",
+      "ANTHROPIC_BASE_URL": "https://api.stepfun.com/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "step-2-16k",
+      "createdAt": "2026-05-26T08:24:00.000000"
+    },
+    {
+      "id": "9c0d1e01",
+      "name": "腾讯混元 Hunyuan-Turbo 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "your-hunyuan-api-key-here",
+      "ANTHROPIC_BASE_URL": "https://api.hunyuan.cloud.tencent.com/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "hunyuan-turbo",
+      "createdAt": "2026-05-26T08:25:00.000000"
+    },
+    {
+      "id": "0d1e2f01",
+      "name": "Together AI Llama-3.3 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "your-together-api-key-here",
+      "ANTHROPIC_BASE_URL": "https://api.together.xyz/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+      "createdAt": "2026-05-26T08:26:00.000000"
+    },
+    {
+      "id": "1e2f3a01",
+      "name": "Fireworks AI 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "your-fireworks-api-key-here",
+      "ANTHROPIC_BASE_URL": "https://api.fireworks.ai/inference/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "accounts/fireworks/models/llama-v3p3-70b-instruct",
+      "createdAt": "2026-05-26T08:27:00.000000"
+    },
+    {
+      "id": "2f3a4b01",
+      "name": "MiniMax 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "your-minimax-api-key-here",
+      "ANTHROPIC_BASE_URL": "https://api.minimax.chat/v1/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "MiniMax-Text-01",
+      "createdAt": "2026-05-26T08:28:00.000000"
+    },
+    {
+      "id": "3a4b5c01",
+      "name": "Cohere Command-R+ 示例配置",
+      "isDefault": false,
+      "ANTHROPIC_AUTH_TOKEN": "your-cohere-api-key-here",
+      "ANTHROPIC_BASE_URL": "https://api.cohere.com/v2/",
+      "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+      "AI_model": "command-r-plus",
+      "createdAt": "2026-05-26T08:29:00.000000"
     }
   ]
 }

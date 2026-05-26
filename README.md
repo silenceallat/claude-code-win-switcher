@@ -8,7 +8,7 @@
 
 ## ✨ 主要特性
 
-- 🎯 **Claude Code专用**: 专为Claude Code用户设计，支持11种主流AI服务无缝切换
+- 🎯 **Claude Code专用**: 专为Claude Code用户设计，支持20+种主流AI服务无缝切换
 - 🚀 **一键切换**: 快速在不同AI环境配置间切换
 - 💻 **无需管理员权限**: 普通用户权限即可使用
 - 🎨 **现代化界面**: Apple风格设计，Toast通知系统
@@ -61,27 +61,50 @@ python app.py
 3. **导入/导出配置**
    - 支持JSON格式配置文件导入导出
    - 方便在不同设备间同步配置
-   - 配置文件中已预置11种AI服务的示例模板
+   - 配置文件中已预置25+种AI服务的示例模板
 
 ### 支持的AI服务
 
 基于 `configs.json` 配置文件，目前支持以下AI服务：
 
-| 服务提供商 | 配置标识 | 典型模型 | API基础URL |
-|-----------|----------|----------|------------|
-| **智谱GLM** | `GLM-4.6` | GLM-4.6 | `open.bigmodel.cn` |
-| **OpenRouter** | `OpenRouter` | Claude Haiku 4.5 | `openrouter.ai` |
-| **魔搭ModelScope** | `ModelScope` | Qwen3-Coder-480B | `api-inference.modelscope.cn` |
-| **OpenAI** | `OpenAI GPT-4o` | GPT-4o-mini | `api.openai.com` |
-| **Azure OpenAI** | `Azure OpenAI` | GPT-4o-mini | Azure定制端点 |
-| **DeepSeek** | `DeepSeek` | DeepSeek-Coder | `api.deepseek.com` |
-| **月之暗面** | `Moonshot` | Moonshot-v1-128k | `api.moonshot.cn` |
-| **SiliconFlow** | `SiliconFlow` | Qwen2.5-Coder-32B | `api.siliconflow.cn` |
-| **豆包Doubao** | `Doubao` | 定制模型 | `ark.cn-beijing.volces.com` |
-| **通义千问** | `DashScope` | Qwen-Max | `dashscope.aliyuncs.com` |
-| **Groq** | `Groq` | Llama-3.1-70B | `api.groq.com` |
+#### 🇨🇳 国产AI服务
+
+| 服务提供商 | 典型模型 | API基础URL |
+|-----------|----------|------------|
+| **智谱GLM** | GLM-4.6, **GLM-5.1** | `open.bigmodel.cn` |
+| **DeepSeek** | DeepSeek-Coder, DeepSeek V3, **DeepSeek V4**, **DeepSeek V4 Pro**, DeepSeek R1 | `api.deepseek.com` |
+| **通义千问 DashScope** | Qwen-Max, Qwen3-235B, Qwen3-Coder | `dashscope.aliyuncs.com` |
+| **魔搭 ModelScope** | Qwen3-Coder-480B | `api-inference.modelscope.cn` |
+| **月之暗面 Moonshot** | Moonshot-v1-128k | `api.moonshot.cn` |
+| **豆包 Doubao** | 定制模型 | `ark.cn-beijing.volces.com` |
+| **百度文心 ERNIE** | ERNIE 4.5 | `qianfan.baidubce.com` |
+| **讯飞星火 SparkDesk** | Spark-Max | `spark-api-open.xf-yun.com` |
+| **百川 Baichuan** | Baichuan4-Turbo | `api.baichuan-ai.com` |
+| **零一万物 Yi** | Yi-Large | `api.lingyiwanwu.com` |
+| **阶跃星辰 StepFun** | Step-2-16k | `api.stepfun.com` |
+| **腾讯混元 Hunyuan** | Hunyuan-Turbo | `api.hunyuan.cloud.tencent.com` |
+| **MiniMax** | MiniMax-Text-01 | `api.minimax.chat` |
+| **SiliconFlow** | Qwen2.5-Coder-32B | `api.siliconflow.cn` |
+
+#### 🌍 国际AI服务
+
+| 服务提供商 | 典型模型 | API基础URL |
+|-----------|----------|------------|
+| **OpenAI** | GPT-4o-mini, **GPT-4.1**, GPT-4.1-mini, GPT-4.1-nano, **o3**, o3-mini, **o4-mini** | `api.openai.com` |
+| **Anthropic Claude** | Claude Sonnet 4 | `api.anthropic.com` |
+| **Google Gemini** | **Gemini 2.5 Pro**, Gemini 2.5 Flash | `generativelanguage.googleapis.com` |
+| **xAI Grok** | **Grok-3**, Grok-3-mini | `api.x.ai` |
+| **Mistral AI** | Mistral-Large, Codestral | `api.mistral.ai` |
+| **Azure OpenAI** | GPT-4o-mini | Azure定制端点 |
+| **OpenRouter** | Claude Haiku 4.5 等多种模型 | `openrouter.ai` |
+| **Groq** | Llama-3.1-70B | `api.groq.com` |
+| **Together AI** | Llama-3.3-70B-Instruct-Turbo | `api.together.xyz` |
+| **Fireworks AI** | Llama-v3p3-70B-Instruct | `api.fireworks.ai` |
+| **Cohere** | Command-R+ | `api.cohere.com` |
 
 > 💡 **提示**: 所有配置使用统一的环境变量 `ANTHROPIC_AUTH_TOKEN`、`ANTHROPIC_BASE_URL`、`AI_model` 等，便于Claude Code无缝切换不同AI服务。
+> 
+> 🆕 **新增模型**: **加粗**标注的为最新添加的热门模型，包括 DeepSeek V4/V4 Pro、GLM-5.1、GPT-4.1 系列、o3/o4-mini、Gemini 2.5、Grok-3 等。
 
 ## 🏗️ 技术架构
 
